@@ -1,0 +1,7 @@
+{
+  "name": "stander-beauty-app",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix salon-app-web run dev -- --open"
+  }
+}

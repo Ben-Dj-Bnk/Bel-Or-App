@@ -1824,12 +1824,62 @@
 }
 
 .session-loading {
+	position: fixed;
+	inset: 0;
 	display: grid;
-	min-height: 100vh;
 	place-items: center;
-	color: var(--color-gray-600);
-	background: var(--color-gray-100);
-	font-size: 14px;
+	overflow: hidden;
+	background: #111;
+}
+
+.session-loading-artwork {
+	position: relative;
+	width: min(100vw, 177.865vh);
+	aspect-ratio: 1366 / 768;
+}
+
+.session-loading-image {
+	position: absolute;
+	inset: 0;
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+.session-loading-start {
+	position: absolute;
+	top: 90.5%;
+	left: 50%;
+	min-width: clamp(160px, 20vw, 280px);
+	min-height: clamp(48px, 7vh, 64px);
+	padding: 0.75rem 1.75rem;
+	transform: translate(-50%, -50%);
+	border: 2px solid #e8c600;
+	border-radius: 999px;
+	background: #d4af37;
+	color: #111;
+	font-size: clamp(15px, 1.5vw, 19px);
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	box-shadow: 0 8px 26px rgb(0 0 0 / 35%);
+	transition: background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.session-loading-start:hover:not(:disabled) {
+	transform: translate(-50%, -50%) scale(1.04);
+	background: #e3c75e;
+	box-shadow: 0 10px 30px rgb(0 0 0 / 45%);
+}
+
+.session-loading-start:focus-visible {
+	outline: 3px solid #fff;
+	outline-offset: 4px;
+}
+
+.session-loading-start:disabled {
+	cursor: wait;
+	opacity: 0.8;
 }
 
 /* Cormorant defaults to old-style figures ("1" reads like "I"): force lining digits for figures. */

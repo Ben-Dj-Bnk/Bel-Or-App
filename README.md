@@ -8,6 +8,9 @@ Application de gestion de salon : `salon-app-backend` (API Express + Sequelize +
 Prérequis : Node.js ≥ 20.19 (≥ 22.18 pour `npm test` côté web ; testé avec 24.19), PostgreSQL ≥ 13.
 
 ```bash
+# Application web depuis la racine du dépôt (ouvre le navigateur)
+npm run dev
+
 # API
 cd salon-app-backend
 cp .env.example .env      # puis remplir les valeurs
