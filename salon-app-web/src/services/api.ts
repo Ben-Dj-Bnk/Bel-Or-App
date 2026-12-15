@@ -1,9 +1,9 @@
 import axios, { isAxiosError } from 'axios';
 import type { AxiosInstance, InternalAxiosRequestConfig } from 'axios';
 
-// VITE_API_URL is checked when the app is built (vite.config.ts, config/apiUrl.ts): the localhost
+// In development the Vite server proxies /api to the local backend, including over a tunnel.
 // fallback only exists for the development server and is removed from production bundles.
-const API_BASE_URL = import.meta.env.VITE_API_URL?.trim() || (import.meta.env.DEV ? 'http://localhost:3000/api' : '');
+const API_BASE_URL = import.meta.env.VITE_API_URL?.trim() || (import.meta.env.DEV ? '/api' : '');
 export const authTokenKey = 'authToken';
 
 class APIClient {

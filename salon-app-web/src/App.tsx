@@ -36,6 +36,11 @@ const CashierPage = lazy(() =>
     default: module.CashierPage,
   })),
 );
+const PosInterfacePage = lazy(() =>
+  import("./pages/posinterface").then((module) => ({
+    default: module.PosInterfacePage,
+  })),
+);
 const AttendancePage = lazy(() =>
   import("./pages/attendancepage").then((module) => ({
     default: module.AttendancePage,
@@ -209,6 +214,14 @@ function App() {
             element={
               <ProtectedPage>
                 <CashierPage />
+              </ProtectedPage>
+            }
+          />
+          <Route
+            path="/client-pos"
+            element={
+              <ProtectedPage>
+                <PosInterfacePage />
               </ProtectedPage>
             }
           />

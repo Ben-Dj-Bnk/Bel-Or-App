@@ -13,6 +13,7 @@ const navigationGroups: { label: string; items: NavItem[] }[] = [
     label: 'Activité',
     items: [
       { label: "Vue d'ensemble", path: '/dashboard' },
+      { label: 'Client Check-in', path: '/client-pos' },
       { label: 'Caisse', path: '/caisse' },
       { label: 'Ventes', path: '/ventes' },
       { label: 'Rendez-vous', path: '/appointments' },
