@@ -137,8 +137,8 @@ const downloadArchive = async (entry: ReportArchive) => {
   const pdf = new jsPDF({ unit: 'mm', format: 'a4' });
   const daily = entry.kind === 'daily';
   const left = 20, right = 190;
-  pdf.setFont('helvetica', 'bold').setFontSize(20).text('Stander Beauty', left, 25);
-  pdf.setFont('helvetica', 'normal').setFontSize(10).setTextColor(150, 120, 30).text('Votre beauté, notre signature', left, 31);
+  pdf.setFont('helvetica', 'bold').setFontSize(20).text("Bel'Or", left, 25);
+  pdf.setFont('helvetica', 'normal').setFontSize(8).setTextColor(150, 120, 30).text('Stander Beauty', left, 31);
   pdf.setTextColor(30, 30, 30).setFontSize(14).setFont('helvetica', 'bold')
     .text(pdfText(daily ? `Rapport du jour · ${formatDate(entry.periodStart)}` : `Rapport de l’exercice ${entry.periodKey}`), left, 46);
   pdf.setFont('helvetica', 'normal').setFontSize(9).setTextColor(110, 110, 110).text(pdfText(`Clôturé le ${formatDateTime(entry.closedAt)}`), left, 52);

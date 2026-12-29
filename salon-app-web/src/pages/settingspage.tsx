@@ -303,7 +303,7 @@ export const SettingsPage = () => {
             <select value={account.role} onChange={(event) => setAccount({ ...account, role: event.target.value as AssignableRole })}>
               {assignableRoles.map((value) => <option key={value} value={value}>{roleLabels[value]}</option>)}
             </select>
-            {account.role === 'viewer' && <span className="field-hint">Lecture seule : suit le salon en direct (application mobile « Stander Beauty – Suivi ») sans rien pouvoir modifier.</span>}
+            {account.role === 'viewer' && <span className="field-hint">Lecture seule : suit le salon « Bel'Or – Stander Beauty » en direct (application mobile) sans rien pouvoir modifier.</span>}
           </label>
           <div className="field-wide flex justify-end gap-2">
             <button type="button" className="btn btn-secondary" onClick={() => setAccount(null)}>Annuler</button>

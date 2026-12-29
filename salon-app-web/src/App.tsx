@@ -6,7 +6,7 @@ import type { User } from "./types";
 import { logout, setUser } from "./redux/slices/authSlice";
 import { apiClient } from "./services/api";
 import { FeedbackProvider } from "./components/UI/Feedback";
-import startupScreen from "./components/stander Beauty waiting page.png";
+import startupScreen from "./components/Bel-Or waiting page.png";
 import { LoginPage } from "./pages/loginpage";
 const ClientsPage = lazy(() =>
   import("./pages/clientspage").then((module) => ({
@@ -142,7 +142,7 @@ function App() {
 
   if (!hasStarted || checkingSession) {
     return (
-      <main className="session-loading" aria-label="Stander Beauty">
+      <main className="session-loading" aria-label="Bel'Or">
         <div className="session-loading-artwork">
           <img
             className="session-loading-image"

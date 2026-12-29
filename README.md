@@ -1,4 +1,4 @@
-# Stander Beauty
+# Bel'Or - Stander Beauty
 
 Application de gestion de salon : `salon-app-backend` (API Express + Sequelize + PostgreSQL) et
 `salon-app-web` (React + Vite, déployable sur Vercel).

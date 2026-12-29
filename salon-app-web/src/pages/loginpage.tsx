@@ -54,11 +54,11 @@ export const LoginPage = () => {
       <main className="auth-panel">
         <div className="auth-card">
           <div className="auth-brand-row">
-            <Link to="/login" className="auth-wordmark" aria-label="Stander Beauty">
+            <Link to="/login" className="auth-wordmark" aria-label="Bel'Or">
               <BrandMark className="studio-monogram" />
               <span className="auth-brand-copy">
-                <strong>Stander Beauty</strong>
-                <small>Votre beauté, notre signature</small>
+                <strong>Bel'Or</strong>
+                <small>Stander Beauty</small>
               </span>
             </Link>
             <ThemeToggle />

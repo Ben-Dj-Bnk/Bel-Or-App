@@ -52,7 +52,7 @@ const titles: [string, string][] = [
 // Title of the current page, secondary pages included (/staff/…, /historique/…).
 // eslint-disable-next-line react-refresh/only-export-components
 export const pageTitle = (pathname: string) =>
-  titles.find(([path]) => pathname === path)?.[1] ?? titles.find(([path]) => pathname.startsWith(`${path}/`))?.[1] ?? 'Stander Beauty';
+  titles.find(([path]) => pathname === path)?.[1] ?? titles.find(([path]) => pathname.startsWith(`${path}/`))?.[1] ?? "Bel'Or";
 
 const NavEntry = ({ item }: { item: NavItem }) => {
   const allowed = useCan(item.permission ?? 'readAnyStaffFinancials');
@@ -157,11 +157,11 @@ const SidebarSearch = () => {
 
 export const Sidebar = () => (
   <aside className="studio-sidebar">
-    <Link to="/dashboard" className="studio-brand" aria-label="Stander Beauty, accueil">
+    <Link to="/dashboard" className="studio-brand" aria-label="Bel'Or, accueil">
       <BrandMark className="studio-monogram" />
       <span className="studio-brand-copy">
-        <strong>Stander Beauty</strong>
-        <small>Votre beauté, notre signature</small>
+        <strong>Bel'Or</strong>
+        <small>Stander Beauty</small>
       </span>
     </Link>
     <SidebarSearch />

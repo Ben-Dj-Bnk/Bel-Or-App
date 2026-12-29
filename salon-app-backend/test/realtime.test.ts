@@ -254,7 +254,7 @@ describe('real-time events', () => {
     const closure = await asAdmin('POST', '/reports/close-day', { date: localDate() });
     await asAdmin('POST', '/reports/close-year', { year: 2025 });
     await asAdmin('DELETE', `/reports/archives/${closure.archive.id}`);
-    await asAdmin('PUT', '/settings', { businessName: 'Stander Beauty Gombe' });
+    await asAdmin('PUT', '/settings', { businessName: "Bel'Or Gombe" });
 
     await asAdmin('DELETE', `/clients/${client.id}`);
     await asAdmin('POST', `/clients/${client.id}/restore`);

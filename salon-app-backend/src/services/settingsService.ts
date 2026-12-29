@@ -31,7 +31,7 @@ const toSettings = (row: SalonSettings | null): Settings => ({
   baseCurrency: row?.baseCurrency ?? 'USD',
   usdToCdfRate: row?.usdToCdfRate == null ? null : Number(row.usdToCdfRate),
   payPeriod: row?.payPeriod === 'weekly' ? 'weekly' : 'monthly',
-  businessName: row?.businessName ?? 'Stander Beauty',
+  businessName: row?.businessName ?? "Bel'Or",
   businessEmail: row?.businessEmail ?? null,
   businessPhone: row?.businessPhone ?? null,
   taxId: row?.taxId ?? null,

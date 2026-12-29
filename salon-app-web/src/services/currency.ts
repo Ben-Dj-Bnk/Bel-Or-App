@@ -18,7 +18,7 @@ export type SalonSettings = {
 // the API (GET /settings) and changed by the administrator (PUT /settings) for every device at once.
 const defaults: SalonSettings = {
   baseCurrency: 'USD', usdToCdfRate: null, payPeriod: 'monthly',
-  businessName: 'Stander Beauty', businessEmail: null, businessPhone: null, taxId: null, businessAddress: null,
+  businessName: "Bel'Or", businessEmail: null, businessPhone: null, taxId: null, businessAddress: null,
 };
 let settings: SalonSettings = defaults;
 const listeners = new Set<() => void>();

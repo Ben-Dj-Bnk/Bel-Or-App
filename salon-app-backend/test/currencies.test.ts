@@ -33,7 +33,7 @@ describe('salon settings and currencies', () => {
 
   test('settings are shared by every account and only the administrator changes them', async () => {
     const initial = (await server.request('GET', '/settings', { token: cashier.token })).body;
-    assert.deepEqual([initial.baseCurrency, initial.usdToCdfRate, initial.businessName, initial.payPeriod], ['USD', null, 'Stander Beauty', 'monthly']);
+    assert.deepEqual([initial.baseCurrency, initial.usdToCdfRate, initial.businessName, initial.payPeriod], ['USD', null, "Bel'Or", 'monthly']);
     assert.equal((await settings(cashier.token, { usdToCdfRate: 2800 })).status, 403);
     for (const body of [{ usdToCdfRate: 0 }, { usdToCdfRate: '2800' }, { baseCurrency: 'EUR' }, { other: 1 }]) {
       assert.equal((await settings(admin.token, body)).status, 400, JSON.stringify(body));

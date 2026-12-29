@@ -218,7 +218,7 @@ export const migrations: Migration[] = [
       const check = (table: string, name: string, condition: string) =>
         run(`ALTER TABLE ${quote(table)} ADD CONSTRAINT ${quote(name)} CHECK (${condition})`);
 
-      await run(`ALTER TABLE "salon_settings" ADD COLUMN IF NOT EXISTS "businessName" VARCHAR(120) NOT NULL DEFAULT 'Stander Beauty'`);
+      await run(`ALTER TABLE "salon_settings" ADD COLUMN IF NOT EXISTS "businessName" VARCHAR(120) NOT NULL DEFAULT 'Bel''Or'`);
       await run('ALTER TABLE "salon_settings" ADD COLUMN IF NOT EXISTS "businessEmail" VARCHAR(254)');
       await run('ALTER TABLE "salon_settings" ADD COLUMN IF NOT EXISTS "businessPhone" VARCHAR(40)');
       await run('ALTER TABLE "salon_settings" ADD COLUMN IF NOT EXISTS "taxId" VARCHAR(60)');
@@ -380,6 +380,13 @@ export const migrations: Migration[] = [
         "staffId" UUID
       )`);
       await run('CREATE INDEX IF NOT EXISTS "activity_events_at" ON "activity_events" ("at")');
+    },
+  },
+  {
+    name: '011-bel-or-brand-name',
+    up: async ({ sequelize, transaction }) => {
+      await sequelize.query(`ALTER TABLE "salon_settings" ALTER COLUMN "businessName" SET DEFAULT 'Bel''Or'`, { transaction });
+      await sequelize.query(`UPDATE "salon_settings" SET "businessName" = 'Bel''Or' WHERE "businessName" = 'Stander Beauty'`, { transaction });
     },
   },
 ];

@@ -72,7 +72,7 @@ export const PosInterfacePage = () => {
   const identifyClient = useCallback(async (value: string) => {
     const id = clientIdFromQr(value);
     if (!id) {
-      setScanMessage("That QR code is not a STANDERBEAUTY client code. Try another scan.");
+      setScanMessage("That QR code is not a BEL'OR client code. Try another scan.");
       return false;
     }
 
@@ -275,8 +275,9 @@ export const PosInterfacePage = () => {
 
       <section className="pos-shell">
         <header className="pos-branding">
-          <img className="pos-logo" src="/logo1.png" alt="STANDERBEAUTY logo" />
-          <p className="pos-brand-name">STANDERBEAUTY</p>
+          <img className="pos-logo" src="/app-icon.png" alt="Bel'Or logo" />
+          <p className="pos-brand-name">BEL'OR</p>
+          <p className="pos-eyebrow">Stander Beauty</p>
           <span className="pos-brand-rule" aria-hidden="true" />
           <p className="pos-eyebrow">Salon client services</p>
           <h1>Client Check-in</h1>
@@ -478,7 +479,7 @@ export const PosInterfacePage = () => {
         )}
 
         <footer className="pos-footer">
-          <span>STANDERBEAUTY</span>
+          <span>BEL'OR</span>
           <span aria-hidden="true">·</span>
           <span>Client Management</span>
         </footer>

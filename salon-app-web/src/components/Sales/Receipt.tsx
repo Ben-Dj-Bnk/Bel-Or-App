@@ -20,7 +20,7 @@ export const Receipt = ({ sale }: { sale: SaleReceipt }) => {
   return (
     <article className="receipt printable" aria-label={`Reçu ${formatReceiptNumber(sale.receiptNumber)}`}>
       <header className="receipt-head">
-        <img src="/logo1.png" alt="" className="receipt-logo" />
+        <img src="/app-icon.png" alt="" className="receipt-logo" />
         <strong>{business.businessName}</strong>
         {business.businessAddress && <span>{business.businessAddress}</span>}
         {(business.businessPhone || business.businessEmail) && <span>{[business.businessPhone, business.businessEmail].filter(Boolean).join(' · ')}</span>}

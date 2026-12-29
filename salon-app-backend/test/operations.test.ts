@@ -39,7 +39,7 @@ describe('receipts, cancellations, debts, team pay and daily history', () => {
 
   test('A. a receipt carries the business details, a number, its lines, payments and currency', async () => {
     assert.equal((await as(admin).put('/settings', {
-      businessName: 'Stander Beauty Gombe', businessEmail: 'contact@stander.example', businessPhone: '+243 990 000 000',
+      businessName: "Bel'Or Gombe", businessEmail: 'contact@belor.example', businessPhone: '+243 990 000 000',
       taxId: 'A1234567B', businessAddress: '12 avenue du Commerce, Kinshasa',
     })).status, 200);
     assert.equal((await as(admin).put('/settings', { businessEmail: 'not-an-email' })).status, 400);
@@ -57,7 +57,7 @@ describe('receipts, cancellations, debts, team pay and daily history', () => {
     const receipt = await as(cashier).get(`/sales/${first.body.id}`);
     assert.equal(receipt.status, 200);
     assert.deepEqual(receipt.body.business, {
-      businessName: 'Stander Beauty Gombe', businessEmail: 'contact@stander.example', businessPhone: '+243 990 000 000',
+      businessName: "Bel'Or Gombe", businessEmail: 'contact@belor.example', businessPhone: '+243 990 000 000',
       taxId: 'A1234567B', businessAddress: '12 avenue du Commerce, Kinshasa',
     });
     assert.equal(receipt.body.clientLabel, 'Mireille');

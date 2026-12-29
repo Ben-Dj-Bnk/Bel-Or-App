@@ -24,7 +24,7 @@ SalonSettings.init(
     baseCurrency: { type: DataTypes.STRING(3), allowNull: false, defaultValue: 'USD' },
     usdToCdfRate: { type: DataTypes.DECIMAL(12, 4), allowNull: true },
     // Shown at the top of receipts.
-    businessName: { type: DataTypes.STRING(120), allowNull: false, defaultValue: 'Stander Beauty' },
+    businessName: { type: DataTypes.STRING(120), allowNull: false, defaultValue: "Bel'Or" },
     businessEmail: { type: DataTypes.STRING(254), allowNull: true },
     businessPhone: { type: DataTypes.STRING(40), allowNull: true },
     taxId: { type: DataTypes.STRING(60), allowNull: true },

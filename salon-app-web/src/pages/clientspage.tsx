@@ -222,7 +222,7 @@ export const ClientsPage = () => {
       )}
 
       {loyaltyCard && (
-        <Modal size="sm" title={loyaltyCard.name} description="Stander Beauty · carte de fidélité" onClose={() => setLoyaltyCard(null)}>
+        <Modal size="sm" title={loyaltyCard.name} description="Bel'Or · carte de fidélité · Stander Beauty" onClose={() => setLoyaltyCard(null)}>
           <div className="text-center">
             <img src={loyaltyCard.image} alt={`Code QR de la carte fidélité de ${loyaltyCard.name}`} className="mx-auto mb-4 h-56 w-56 rounded" />
             <p className="text-sm text-gray-600">Solde de fidélité</p>

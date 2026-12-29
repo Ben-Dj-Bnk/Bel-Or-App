@@ -1,6 +1,6 @@
 # salon-app-web
 
-Interface web de Stander Beauty (React + Vite + Tailwind CSS 4), servie par Vercel en production.
+Interface web du salon Bel'Or, entreprise Stander Beauty (React + Vite + Tailwind CSS 4), servie par Vercel en production.
 
 Démarrage, variables d'environnement, tests et déploiement : voir le [README du projet](../README.md).
 
